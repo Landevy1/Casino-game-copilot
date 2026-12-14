@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22.1)
+project(slot CXX)
+set(CMAKE_CXX_STANDARD 17)
+add_library(slot SHARED slot_jni.cpp)
+target_link_options(slot PRIVATE -Wl,-z,max-page-size=16384)
