@@ -24,7 +24,7 @@ Open this folder (the folder containing `settings.gradle`) in Android Studio or 
 ./gradlew :app:assembleDebug
 ```
 
-A Gradle wrapper is not included in the supplied archive, so generate one from an installed Gradle distribution (`gradle wrapper --gradle-version 8.9`) before using the wrapper command. Android APK build has not been verified in this repair environment.
+The repository includes the Gradle 8.9 wrapper. Android APK builds run in GitHub Actions, where the Android SDK, NDK, and CMake are installed by the workflow.
 
 ## Notes
 The game remains a simulated, single-player slot game. The fixed wager and existing paytable/distribution were not changed. The RTP simulation is an estimate from the configured random distribution, not a guarantee for an individual session.
